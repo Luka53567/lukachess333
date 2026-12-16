@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LukaChess333 - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: #101010;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px 20px;
+        }
+        .admin-container {
+            max-width: 850px;
+            margin: 40px auto;
+        }
+        .admin-box {
+            background: #1c1c1c;
+            border: 1px solid #b89135;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 20px 0;
+        }
+        h1, h2 { color: #d4af37; }
+        input, button {
+            padding: 12px;
+            margin: 6px 0;
+            border-radius: 6px;
+            border: none;
+        }
+        input {
+            background: #333;
+            color: white;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        button {
+            background: #d4af37;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .delete-button {
+            background: #a83232;
+            color: white;
+            margin-left: 10px;
+        }
+        .record {
+            background: #292929;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 6px;
+            overflow-wrap: anywhere;
+        }
+        #dashboard { display: none; }
+        #message { color: #d4af37; }
+    </style>
+</head>
+<body>
+<div class="admin-container">
+
+    <h1>LukaChess333 Admin Panel</h1>
+
+    <div id="login" class="admin-box">
+        <h2>Admin Login</h2>
+        <input id="email" type="email" placeholder="Admin email">
+        <input id="password" type="password" placeholder="Password">
+        <button id="loginBtn">LOGIN</button>
+        <p id="message"></p>
+    </div>
+
+    <div id="dashboard">
+        <button id="logoutBtn">LOG OUT</button>
+
+        <div class="admin-box">
+            <h2>Competition Entries</h2>
+            <div id="entriesList">Loading...</div>
+        </div>
+
+        <div class="admin-box">
+            <h2>Add a Champion</h2>
+            <input id="championUsername" placeholder="Chess.com username">
+            <input id="achievement" placeholder="Achievement">
+            <button id="addChampionBtn">ADD CHAMPION</button>
+            <p id="championMessage"></p>
+        </div>
+
+        <div class="admin-box">
+            <h2>Hall of Champions</h2>
+            <div id="championsList">Loading...</div>
+        </div>
+    </div>
+</div>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>
